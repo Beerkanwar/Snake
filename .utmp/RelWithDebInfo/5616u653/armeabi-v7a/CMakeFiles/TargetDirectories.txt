@@ -1,0 +1,8 @@
+C:/Users/beer1/Desktop/Code/CSharp/Snake/.utmp/RelWithDebInfo/5616u653/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/beer1/Desktop/Code/CSharp/Snake/.utmp/RelWithDebInfo/5616u653/armeabi-v7a/CMakeFiles/rebuild_cache.dir
+C:/Users/beer1/Desktop/Code/CSharp/Snake/.utmp/RelWithDebInfo/5616u653/armeabi-v7a/GameActivity/CMakeFiles/game.dir
+C:/Users/beer1/Desktop/Code/CSharp/Snake/.utmp/RelWithDebInfo/5616u653/armeabi-v7a/GameActivity/CMakeFiles/edit_cache.dir
+C:/Users/beer1/Desktop/Code/CSharp/Snake/.utmp/RelWithDebInfo/5616u653/armeabi-v7a/GameActivity/CMakeFiles/rebuild_cache.dir
+C:/Users/beer1/Desktop/Code/CSharp/Snake/.utmp/RelWithDebInfo/5616u653/armeabi-v7a/FramePacing/CMakeFiles/swappywrapper.dir
+C:/Users/beer1/Desktop/Code/CSharp/Snake/.utmp/RelWithDebInfo/5616u653/armeabi-v7a/FramePacing/CMakeFiles/edit_cache.dir
+C:/Users/beer1/Desktop/Code/CSharp/Snake/.utmp/RelWithDebInfo/5616u653/armeabi-v7a/FramePacing/CMakeFiles/rebuild_cache.dir

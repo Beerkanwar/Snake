@@ -1,0 +1,23 @@
+# ninja log v5
+968	1358	8033382799413562	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	807b1112cf6c521a
+15	1804	8033382803762240	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	25c71df08cdeecd7
+146	1485	8033382800550257	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	a07db0ac59b74aa2
+305	1766	8033382803419786	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	cc6668ef2f011523
+242	1608	8033382801812847	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	92b791e1ef4c4bc2
+82	1292	8033382798589575	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	e2fefe6c29eb1ad8
+1359	2017	8033382805761948	C:/Users/beer1/Desktop/Code/CSharp/Snake/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/5616u653/obj/arm64-v8a/libswappywrapper.so	76abfb2fc9438a47
+604	2031	8033382806095517	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	24e7770e5ee6917d
+488	2143	8033382807197485	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	222c61c4673d0ac9
+789	2304	8033382808828703	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	5297d84e1ba299d2
+2304	2575	8033382811542525	C:/Users/beer1/Desktop/Code/CSharp/Snake/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/5616u653/obj/arm64-v8a/libgame.so	5f5116403fe3bd47
+599	960	8033387364158071	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	807b1112cf6c521a
+962	1553	8033387369682475	C:/Users/beer1/Desktop/Code/CSharp/Snake/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/5616u653/obj/arm64-v8a/libswappywrapper.so	76abfb2fc9438a47
+449	1897	8033387373460725	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	24e7770e5ee6917d
+99	1932	8033387373819913	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	e2fefe6c29eb1ad8
+171	1946	8033387373966129	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	a07db0ac59b74aa2
+368	1960	8033387374066711	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	cc6668ef2f011523
+239	1995	8033387374453830	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	92b791e1ef4c4bc2
+509	2059	8033387375091778	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	5297d84e1ba299d2
+301	2194	8033387376455305	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	222c61c4673d0ac9
+9	2280	8033387377296730	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	25c71df08cdeecd7
+2281	2549	8033387380033873	C:/Users/beer1/Desktop/Code/CSharp/Snake/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/5616u653/obj/arm64-v8a/libgame.so	5f5116403fe3bd47
